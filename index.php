@@ -9,7 +9,7 @@
             font-family: Arial, sans-serif;
             text-align: center;
             margin: 0;
-            padding: 0;
+            padding: 0;    
         }
 
         header {
@@ -46,7 +46,7 @@
 
     <main>
         
-        <a href="gerenciar_tarefas.php">Gerenciamento de Tarefas</a>
+        <a href="gerenciar_tarefas.php">Gerenciamento de Tarefas </a>
         <a href="cadastro_usuarios.php">Cadastro de Usuários</a>
         <a href="cadastro_tarefas.php">Cadastro de Tarefas</a>
 
